@@ -1,2 +1,2 @@
 # TR_Craze_Music
-This is TR Craze Music App for android
+Immerse yourself in the music of TR Craze, the South Sudanese rapper known for his powerful storytelling and rapid-fire wordplay. This app brings you his unique blend of hip-hop, drill, and African rhythms, celebrating identity, resilience, and hope. Explore his discography, featuring tracks like 'Tule Tule' and 'Raam Mi Raan,' where he blends languages such as Naath, Nuer, Wolof, and English. Discover why TR Craze is considered one of the most exciting voices in the UK music scene.
